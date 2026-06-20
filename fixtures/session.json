@@ -1,0 +1,32 @@
+{
+  "workspaceId": "ops-desk",
+  "displays": [
+    { "id": "built-in", "x": 0, "y": 0, "width": 1440, "height": 900 },
+    { "id": "sidecar", "x": 1440, "y": 0, "width": 1280, "height": 720 }
+  ],
+  "windows": [
+    {
+      "id": "main",
+      "title": "DockDesk",
+      "bounds": { "x": 80, "y": 70, "width": 1100, "height": 720 },
+      "activeTabId": "inbox",
+      "tabs": [
+        { "id": "inbox", "title": "Inbox", "filePath": "/desk/inbox.md", "dirty": false },
+        { "id": "runbook", "title": "Runbook", "filePath": "/desk/runbook.md", "dirty": true }
+      ]
+    },
+    {
+      "id": "detached",
+      "title": "Detached Notes",
+      "bounds": { "x": 1660, "y": 84, "width": 780, "height": 560 },
+      "activeTabId": "notes",
+      "tabs": [
+        { "id": "notes", "title": "Notes", "filePath": "/desk/notes.md", "dirty": false }
+      ]
+    }
+  ],
+  "recentFiles": [
+    "/desk/inbox.md",
+    "/desk/notes.md"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "dockdesk-t093",
+  "version": "1.0.0",
+  "description": "Desktop GUI state bug-fix benchmark for DockDesk.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./bin/demo.js"
+  },
+  "license": "UNLICENSED"
+}
